@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Giới thiệu — Bùi Thị Khánh Trang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fce4ec;
+      --card:#ffffff;
+      --accent1:#ff80ab;
+      --accent2:#b388ff;
+      --muted:#555;
+      --glass:rgba(255,255,255,0.6);
+      font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(135deg,#fce4ec,#e1bee7,#bbdefb);
+      color:#333;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:30px;
+    }
+    .container{
+      width:100%;
+      max-width:900px;
+      background:var(--card);
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+      display:grid;
+      grid-template-columns:300px 1fr;
+      overflow:hidden;
+    }
+    @media(max-width:800px){
+      .container{grid-template-columns:1fr;}
+    }
+    .left{
+      background:linear-gradient(180deg,#f8bbd0,#e1bee7);
+      padding:30px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      text-align:center;
+    }
+    .avatar{
+      width:160px;
+      height:160px;
+      border-radius:20px;
+      overflow:hidden;
+      border:3px solid #fff;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      margin-bottom:15px;
+    }
+    .avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+    .name{font-size:22px;font-weight:700;color:#333;}
+    .subtitle{font-size:14px;color:#666;margin-bottom:10px;}
+    .badges{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:10px;}
+    .badge{background:#fce4ec;padding:5px 10px;border-radius:10px;font-size:12px;color:#444;}
+    .contact a{display:block;color:#333;text-decoration:none;margin:5px 0;font-size:14px;}
+    .contact a:hover{text-decoration:underline;}
+    .right{padding:30px;}
+    h2{margin-top:0;color:#555;}
+    p{color:#555;font-size:15px;line-height:1.6;}
+    .links{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;}
+    .btn{
+      background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      color:white;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+    }
+    .btn:hover{opacity:0.9;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="left">
+      <div class="avatar">
+        <img src="https://sf-static.upanhlaylink.com/img/image_20251027db3a086b01e4ef820a3dc3de01c44fb8.jpg" alt="Ảnh đại diện">
+      </div>
+      <div class="name">Bùi Thị Khánh Trang</div>
+      <div class="subtitle">Học sinh — A2-K59-Phú Xuyên A</div>
+      <div class="badges">
+        <div class="badge">Nữ</div>
+        <div class="badge">25/09/2008</div>
+        <div class="badge">Phú Xuyên, Hà Nội</div>
+      </div>
+      <div class="contact">
+        <a href="tel:0968094421">📞 0968 094 421</a>
+        <a href="https://www.instagram.com/tbuzi_09" target="_blank">📷 Instagram: @tbuzi_09</a>
+        <a href="https://www.facebook.com/share/17S3TsKyfo/?mibextid=wwXIfr" target="_blank">🌐 Facebook</a>
+      </div>
+    </aside>
+    <section class="right">
+      <h2>Giới thiệu bản thân</h2>
+      <p>Xin chào! Mình là <strong>Bùi Thị Khánh Trang</strong> – học sinh lớp <strong>A2-K59-Phú Xuyên A</strong>. Mình là người vui vẻ, thân thiện và luôn muốn học hỏi điều mới mỗi ngày 💕</p>
+      <h2>Sở thích</h2>
+      <p>Mình thích xem phim 🎬, ăn 🍰, ngủ 😴 và tận hưởng cuộc sống thật nhẹ nhàng, đáng yêu 💖</p>
+      <div class="links">
+        <a href="https://www.facebook.com/share/17S3TsKyfo/?mibextid=wwXIfr" class="btn" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/tbuzi_09" class="btn" target="_blank">Instagram</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
